@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); background: #eaf6f8; color: #0b2e3d; }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li, span, dd { text-wrap: pretty; }
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.fade-up { animation: fade-up 0.45s ease both; }
+
+@keyframes pop-in { 0% { transform: scale(0.4); opacity: 0; } 70% { transform: scale(1.15); } 100% { transform: scale(1); opacity: 1; } }
+.pop-in { animation: pop-in 0.4s ease both; transform-origin: bottom center; }
+
+@keyframes swim { 0% { transform: translateX(-12vw); } 100% { transform: translateX(112vw); } }
+@keyframes swim-rev { 0% { transform: translateX(112vw) scaleX(-1); } 100% { transform: translateX(-12vw) scaleX(-1); } }
+.fish-swim { animation: swim linear infinite; }
+.fish-swim-rev { animation: swim-rev linear infinite; }
+
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.bob { animation: bob 3s ease-in-out infinite; }
+
+@keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 0.8; } 100% { transform: translateY(-190px); opacity: 0; } }
+.bubble { animation: rise 5s ease-in infinite; }
+
+@keyframes float-plus { 0% { opacity: 1; transform: translate(-50%, 0) scale(1); } 100% { opacity: 0; transform: translate(-50%, -56px) scale(1.25); } }
+.float-plus { animation: float-plus 0.9s ease-out both; }
+
+@keyframes sway { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+.sway { animation: sway 4s ease-in-out infinite; transform-origin: bottom center; }
+
+@keyframes shimmer { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+.shimmer { background-size: 200% 200%; animation: shimmer 8s ease infinite; }
+
+.coral-transition, .coral-transition * { transition: fill 0.8s ease, background-color 0.8s ease, opacity 0.6s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fade-up, .pop-in, .fish-swim, .fish-swim-rev, .bob, .bubble, .float-plus, .sway, .shimmer { animation: none; }
+}
