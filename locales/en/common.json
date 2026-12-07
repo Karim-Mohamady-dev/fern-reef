@@ -1,1 +1,262 @@
-{"brand":"Fern","brandTag":"every tap regrows a reef","cardCopied":"Copied!","cardCopy":"Copy card text","cardCorals":"Corals planted","cardEmptyName":"Your name here","cardHealth":"Reef health","cardMember":"Reef Guardian","cardNameHint":"Saved on this device only.","cardNameLabel":"Your name","cardNamePlaceholder":"e.g. Alex Morgan","cardSince":"Guardian since today","cardSub":"Your supporter card grows with your reef. Type your name and it is yours to share.","cardTaps":"Taps","cardTitle":"Get the Reef card","close":"Close","coralsLabel":"Corals planted","creature1Diet":"Algae and tiny zooplankton","creature1Fact":"Clownfish live safely among stinging anemone tentacles — the anemone protects them, and they keep it clean.","creature1Habitat":"Warm shallow reefs, inside sea anemones","creature1Name":"Clownfish","creature1Status":"Least concern","creature2Diet":"Seagrass, algae and jellyfish","creature2Fact":"Female sea turtles return to the very beach where they hatched to lay their own eggs, sometimes after crossing whole oceans.","creature2Habitat":"Open ocean and coastal reefs","creature2Name":"Sea Turtle","creature2Status":"Endangered","creature3Diet":"Plankton, plus food from symbiotic algae","creature3Fact":"A coral is not a rock — it is a colony of thousands of tiny animals called polyps, each smaller than a grain of rice.","creature3Habitat":"Sunlit shallow tropical reefs","creature3Name":"Coral Polyp","creature3Status":"Vulnerable","creature4Diet":"Tiny shrimp and plankton","creature4Fact":"Seahorses are terrible swimmers, so they wrap their tails around seagrass and coral to hold on — and the males carry the babies.","creature4Habitat":"Seagrass beds and sheltered reefs","creature4Name":"Seahorse","creature4Status":"Vulnerable","creature5Diet":"Fish, squid and crustaceans","creature5Fact":"Reef sharks keep the reef balanced by hunting sick and weak fish — a reef with sharks is usually a healthy reef.","creature5Habitat":"Coral reef drop-offs and lagoons","creature5Name":"Reef Shark","creature5Status":"Near threatened","creature6Diet":"Crabs, shrimp and molluscs","creature6Fact":"An octopus has three hearts, blue blood, and can change colour and texture in a blink to vanish into the reef.","creature6Habitat":"Reef crevices and rocky dens","creature6Name":"Octopus","creature6Status":"Least concern","demo":"Demo","donateButton":"Donate (demo)","donateMonthly":"Monthly","donateMonthlyNote":"Charged once a month in the demo — cancel anytime, in the demo.","donateOnce":"One-time","donateOnceNote":"A single demo gift — no payment is taken.","donatePickTier":"Pick a tier first","donateRef":"Demo reference","donateSub":"Pick a tier. This is a demo — no payment is taken and no money moves.","donateThanks":"Thank you! Your demo donation is in.","donateTitle":"Help the reef grow","fishLabel":"Fish home","footerNote":"Fern is a demo conservation site. All donations, figures and cards are demo only — no payment is taken and no real reef is planted from this page.","footerRights":"All visuals are drawn with CSS and SVG. No photos were used.","footerSource":"An original rebuild inspired by SmartDuke reel 24 (“Every tap regrows”) — the Fern reef site. Built from the cover frame only; no source code or assets were copied.","guideDiet":"Diet","guideHabitat":"Habitat","guideStatus":"Status","guideSub":"Six neighbours of the reef. Tap one to learn about it.","guideTapHint":"Tap a creature to learn about it","guideTitle":"Meet the reef","heroCardCta":"Get the Reef card","heroEyebrow":"An interactive ocean conservation site","heroHint":"Your progress is saved on this device, so the reef you grow today is still here tomorrow.","heroSub":"This reef starts bleached and quiet. Tap anywhere on the water and a coral grows back, a fish comes home, and the reef gets healthier — one tap at a time.","heroTapCta":"Tap the reef","heroTitle":"Every tap regrows a reef.","how1Body":"Every tap plants a coral where you touched. Every third tap brings a fish home.","how1Title":"Tap the reef","how2Body":"The health meter climbs from Bleached to Flourishing, and the water gets brighter and busier as it does.","how2Title":"Watch it regrow","how3Body":"Get your Reef card with your name, your health score and your corals — and show a friend how to regrow their own reef.","how3Title":"Share your card","howSub":"Three small steps, one growing reef.","howTitle":"How it works","maxHealth":"The reef is fully flourishing — thank you!","navCard":"Reef Card","navDonate":"Donate","navGuide":"Marine Life","navHow":"How It Works","navReef":"The Reef","nextStage":"taps to the next stage","perMonth":"per month","reefHealth":"Reef health","reefSub":"Tap anywhere on the reef to plant a coral. Every third tap brings a fish home.","reefTitle":"The living reef","resetConfirm":"Start the reef over? Your taps, corals and fish will be cleared.","resetReef":"Start over","stageBleached":"Bleached","stageDescBleached":"The reef is pale and quiet. It needs your taps — every coral counts.","stageDescFlourishing":"A flourishing reef! Dense coral, darting fish, and a whole ecosystem humming.","stageDescRecovering":"Colour is coming back. Small corals are taking hold and the first fish are circling.","stageDescThriving":"The reef is alive again — bright corals, busy fish, and clean, clear water.","stageFlourishing":"Flourishing","stageRecovering":"Recovering","stageThriving":"Thriving","stat1Label":"Corals planted (demo)","stat1Value":"12,480","stat2Label":"Reefs restored (demo)","stat2Value":"86","stat3Label":"Reef Guardians (demo)","stat3Value":"4,210","stat4Label":"Fish species back (demo)","stat4Value":"132","statsDemoNote":"All figures on this page are demo figures.","statsSub":"Demo figures for this demo site — they illustrate what a real campaign page would show.","statsTitle":"The reef, in numbers","tapPrompt":"Tap the water to regrow the reef","tapsLabel":"Taps","tier15Note":"Plants 5 coral fragments","tier30Note":"Restores 1 square metre of reef","tier50Note":"Adopts a reef patch for a year","tier5Note":"Plants 1 coral fragment"}
+{
+  "nav": {
+    "product": "The reefs",
+    "features": "How it works",
+    "how": "The science",
+    "pricing": "Fund a reef",
+    "faq": "FAQ",
+    "cta": "Fund a fragment",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Six reefs · Gulf of Aqaba",
+    "title": "Every tap regrows a reef",
+    "subtitle": "Fern funds coral restoration by the fragment. You see which reef, which nursery, which diver planted it, and whether it was still alive at the six-month check. You pay per fragment that survives, not per promise.",
+    "proof": "1 fragment = $6 · 6 reefs · survival checked every 6 months",
+    "trust": "14,200 fragments planted since 2022",
+    "photoAlt": "Clear shallow water over a coral reef",
+    "caption": "Reef 3, Dahab, 61% survival at 12 months"
+  },
+  "panel": {
+    "label": "This month",
+    "note": "A fragment that does not survive is replaced from the same nursery at no cost.",
+    "items": [
+      {
+        "name": "Reef 1 · Dahab",
+        "meta": "410 fragments · 74% alive at 6 months",
+        "value": "Growing"
+      },
+      {
+        "name": "Reef 2 · Nuweiba",
+        "meta": "280 fragments · 68% alive · bleaching watch",
+        "value": "Watch"
+      },
+      {
+        "name": "Reef 3 · Aqaba",
+        "meta": "520 fragments · 61% alive at 12 months",
+        "value": "Growing"
+      },
+      {
+        "name": "Reef 6 · Taba",
+        "meta": "New site · nursery built in March",
+        "value": "Started"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "14,200",
+        "label": "fragments planted since 2022"
+      },
+      {
+        "value": "67%",
+        "label": "still alive at the twelve-month check"
+      },
+      {
+        "value": "6",
+        "label": "reefs, each with a named dive team"
+      },
+      {
+        "value": "$6",
+        "label": "per fragment, replaced if it dies"
+      }
+    ],
+    "note": "Every check is photographed and logged with the fragment number."
+  },
+  "problem": {
+    "eyebrow": "Why Fern",
+    "title": "Reef donations usually vanish into a budget line",
+    "text": "You give to a fund, you get a certificate, and nothing tells you whether a single coral lived. Restoration is measurable, so it should be shown that way.",
+    "items": [
+      {
+        "title": "Paid per survivor",
+        "text": "The cost of a fragment is only counted when it is alive at the check. Dead fragments are replaced from the nursery."
+      },
+      {
+        "title": "A number per fragment",
+        "text": "Each fragment has an ID, a photo at planting, and a photo at every check, on the reef page."
+      },
+      {
+        "title": "The team is named",
+        "text": "Every reef has a dive team with names, and their reports are published whether the news is good or bad."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "How it works",
+    "title": "How a fragment gets planted",
+    "items": [
+      {
+        "title": "Nursery",
+        "text": "Fragments are grown on ropes and frames in the nursery for four to eight months before they go to the reef."
+      },
+      {
+        "title": "Planting",
+        "text": "A diver cements the fragment to bare substrate, photographs it, and logs the GPS point."
+      },
+      {
+        "title": "Six-month check",
+        "text": "Survival, growth in millimetres, and the water temperature at the site, logged by the same team."
+      },
+      {
+        "title": "Replacement",
+        "text": "Anything dead is replaced from the nursery, and the record shows both the loss and the replacement."
+      },
+      {
+        "title": "The reef page",
+        "text": "Each reef has a page with its fragments, its checks and its dive team, updated the week of the dive."
+      },
+      {
+        "title": "Open data",
+        "text": "The full dataset is downloadable, including the fragments that failed."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "The science",
+    "title": "What we measure",
+    "items": [
+      {
+        "title": "Survival",
+        "text": "The share of planted fragments still attached and alive at six and twelve months, per reef."
+      },
+      {
+        "title": "Growth",
+        "text": "Linear extension in millimetres per month, measured on a marked subset of fragments."
+      },
+      {
+        "title": "Heat stress",
+        "text": "Degree heating weeks at each site, so a bad year is explained rather than hidden."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Supporters",
+    "title": "What supporters say",
+    "items": [
+      {
+        "quote": "I funded forty fragments on Reef 3 and I get a photo of the same coral every six months. Two died in the 2024 heat and were replaced, and they showed me that too.",
+        "name": "Hana Selim",
+        "role": "Funds Reef 3 monthly",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "The dataset is the reason I trust it. It includes the failures, which is more than any charity report I have read.",
+        "name": "Daniel Rask",
+        "role": "Marine biology teacher",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Fund a reef",
+    "title": "Pay per fragment",
+    "subtitle": "One-off or monthly. The price includes the nursery, the dive and the checks, and a dead fragment is replaced.",
+    "monthly": "One-off",
+    "yearly": "Monthly",
+    "yearlyNote": "Cancel any time",
+    "note": "Prices in USD per fragment.",
+    "popular": "Most supporters start here",
+    "tiers": [
+      {
+        "name": "Ten fragments",
+        "desc": "One reef of your choice",
+        "priceMonthly": "$60",
+        "priceYearly": "$10/mo",
+        "period": "one-off",
+        "features": [
+          "10 fragment IDs",
+          "Photos at planting",
+          "Six-month check",
+          "Replacement if lost"
+        ],
+        "cta": "Fund a fragment"
+      },
+      {
+        "name": "Fifty fragments",
+        "desc": "Spread across two reefs",
+        "priceMonthly": "$300",
+        "priceYearly": "$50/mo",
+        "period": "one-off",
+        "features": [
+          "50 fragment IDs",
+          "Photos at every check",
+          "Reef report by email",
+          "Replacement if lost"
+        ],
+        "cta": "Fund a reef"
+      },
+      {
+        "name": "A nursery frame",
+        "desc": "One frame, one reef",
+        "priceMonthly": "$2,400",
+        "priceYearly": "$200/mo",
+        "period": "one frame",
+        "features": [
+          "120 fragments",
+          "Your name on the frame",
+          "Dive team report",
+          "Site visit invitation"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you fund",
+    "items": [
+      {
+        "q": "What happens if a fragment dies?",
+        "a": "It is replaced from the same nursery at no extra cost, and the record keeps both the loss and the replacement so the survival rate stays honest."
+      },
+      {
+        "q": "Can I visit a reef?",
+        "a": "Yes, twice a year we take a small group to Reef 1 and Reef 3 with the dive team. Supporters get first refusal."
+      },
+      {
+        "q": "Who does the diving?",
+        "a": "Three local teams, named on each reef page, working under a marine science permit from the Egyptian environment agency."
+      }
+    ]
+  },
+  "final": {
+    "title": "Fund a fragment",
+    "text": "Six dollars, one fragment ID, and a photo of the same coral every six months.",
+    "cta": "Fund a fragment",
+    "note": "Replaced if it dies · Open data · Cancel any time",
+    "photoAlt": "A diver working on a coral nursery frame"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Fund a fragment",
+    "errorRequired": "Enter your email to fund a fragment.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. Your fragment IDs and the reef page are on their way.",
+    "privacyNote": "We use your email only for the reef updates you choose."
+  },
+  "footer": {
+    "tagline": "Coral restoration funded by the fragment, with a photo and a survival check for every one.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Fern keeps your email and the fragments you funded.",
+    "termsText": "This is a demo terms notice. Donations fund nursery, dive and monitoring costs; replacement of lost fragments is included."
+  },
+  "cookie": {
+    "text": "We use cookies to remember the reef you follow and your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample reef",
+    "backTop": "Back to top"
+  }
+}
